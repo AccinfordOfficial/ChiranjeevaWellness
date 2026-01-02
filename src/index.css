@@ -1,0 +1,148 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Bubblegum+Sans&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 44 36% 95%;
+    --foreground: 25 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 30% 15%;
+
+    --primary: 153 100% 20.2%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 43 53% 70%;
+    --secondary-foreground: 25 30% 15%;
+
+    --muted: 45 33% 85%;
+    --muted-foreground: 25 5% 45%;
+
+    --accent: 45 33% 90%;
+    --accent-foreground: 25 30% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 45 33% 85%;
+    --input: 45 33% 85%;
+    --ring: 153 100% 20.2%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 25 30% 15%;
+    --sidebar-primary: 153 100% 20.2%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 33% 90%;
+    --sidebar-accent-foreground: 25 30% 15%;
+    --sidebar-border: 45 33% 85%;
+    --sidebar-ring: 153 100% 20.2%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-poppins;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-poppins font-medium;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply container mx-auto px-4 md:px-6 lg:px-8;
+  }
+  
+  .btn-primary {
+    @apply bg-chiranjeeva-green text-white hover:bg-chiranjeeva-green-dark px-6 py-2.5 rounded-md transition-colors duration-300 font-medium;
+  }
+  
+  .btn-secondary {
+    @apply bg-chiranjeeva-gold text-chiranjeeva-brown hover:bg-chiranjeeva-brown hover:text-white px-6 py-2.5 rounded-md transition-colors duration-300 font-medium;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-poppins font-medium mb-4 text-chiranjeeva-green-dark relative pb-3 inline-block;
+  }
+  
+  .section-title::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-2/3 h-1 bg-chiranjeeva-gold;
+  }
+  
+  .card-shadow {
+    @apply shadow-md hover:shadow-lg transition-shadow duration-300;
+  }
+  
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  
+  .animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.bg-banner
+{
+   backgroundImage: url('../public/lovable-uploads/Banners/form_banner.png');
+}
+
+.bg-chiranjeeva-green\/70 {
+  background-color: #00683703;
+}
+.skyblue00adef
+{
+  background-color: #6caa38 !important;
+}
+.btn-primary
+{
+  background-color: #00adef !important;
+}
+.btn-primary:hover
+{
+  background-color: #6caa38 !important;
+}
+.btn-success
+{
+  background-color: #6caa38 !important;
+  border-radius: calc(var(--radius) - 2px);
+    --tw-bg-opacity: 1;
+    background-color: rgb(0 104 55 / var(--tw-bg-opacity, 1));
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 0.625rem;
+    padding-bottom: 0.625rem;
+    font-weight: 500;
+    --tw-text-opacity: 1;
+    color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+    animation-duration: 300ms;
+}
+.bgf6fce7
+{
+  background-color: #f6fce7 ;
+}
